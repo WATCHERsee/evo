@@ -1,0 +1,728 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="icon" href="./assets/images/Logo.png" type="image/png">
+
+  <title>EVO TECH STUDIO</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+    crossorigin="anonymous"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.2/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+  <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+
+  <link rel="stylesheet" href="./assets/css/about.css">
+  <link rel="stylesheet" href="./assets/css/style.css">
+  <link rel="stylesheet" href="./assets/css/service.css">
+  <link rel="stylesheet" href="./assets/css/portfolio.css">
+
+
+</head>
+
+<body>
+
+
+  <!-- =================================== NAVBAR SECTION =========================================  -->
+
+  <nav class="evo-navbar">
+    <div class="evo-navbar__container">
+      <!-- Logo -->
+      <a href="./index.html" class="evo-navbar__logo">
+        <img src="./assets/images/Logo.png" alt="EVO TECH STUDIO" />
+      </a>
+
+      <!-- Main Navigation -->
+      <div class="evo-navbar__menu">
+        <ul class="evo-navbar__links">
+          <li class="evo-navbar__item">
+            <a href="./index.html" class="evo-navbar__link">
+              <span class="evo-navbar__link-text">Home</span>
+              <span class="evo-navbar__link-indicator"></span>
+            </a>
+          </li>
+          <li class="evo-navbar__item">
+            <a href="./about.html" class="evo-navbar__link">
+              <span class="evo-navbar__link-text">About us</span>
+              <span class="evo-navbar__link-indicator"></span>
+            </a>
+          </li>
+          <li class="evo-navbar__item">
+            <a href="./service.html" class="evo-navbar__link">
+              <span class="evo-navbar__link-text">Service</span>
+              <span class="evo-navbar__link-indicator"></span>
+            </a>
+          </li>
+          <li class="evo-navbar__item">
+            <a href="./portfolio.html" class="evo-navbar__link  evo-navbar__link--active">
+              <span class="evo-navbar__link-text">Portfolio</span>
+              <span class="evo-navbar__link-indicator"></span>
+            </a>
+          </li>
+          <li class="evo-navbar__item">
+            <a href="./contact.html" class="evo-navbar__link">
+              <span class="evo-navbar__link-text">Contact</span>
+              <span class="evo-navbar__link-indicator"></span>
+            </a>
+          </li>
+        </ul>
+      </div>
+
+      <!-- CTA Button -->
+      <div class="evo-navbar__cta">
+        <button class="evo-btn">
+          <span class="evo-btn__gradient-bg"></span>
+          <span class="evo-btn__text"><a href="./quote.html" style="color: inherit; text-decoration: none;">Get a Quote
+            </a></span>
+          <span class="evo-btn__icon">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M5 12H19M19 12L12 5M19 12L12 19" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round" />
+            </svg>
+          </span>
+        </button>
+      </div>
+
+      <!-- Mobile Toggle -->
+      <button class="evo-navbar__toggle" type="button" aria-label="Toggle menu">
+        <span class="evo-navbar__toggle-line"></span>
+        <span class="evo-navbar__toggle-line"></span>
+        <span class="evo-navbar__toggle-line"></span>
+      </button>
+
+      <!-- Mobile Menu -->
+      <div class="evo-mobile-menu">
+        <div class="evo-mobile-menu__header">
+          <h3 class="evo-mobile-menu__title"></h3>
+          <button class="evo-mobile-menu__close" aria-label="Close menu">
+            <!-- <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M18 6L6 18M6 6L18 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round" />
+            </svg> -->
+          </button>
+        </div>
+        <div class="evo-mobile-menu__body">
+          <ul class="evo-mobile-menu__links">
+            <li class="evo-mobile-menu__item">
+              <a href="./index.html" class="evo-mobile-menu__link">Home</a>
+            </li>
+            <li class="evo-mobile-menu__item">
+              <a href="./about.html" class="evo-mobile-menu__link">About us</a>
+            </li>
+            <li class="evo-mobile-menu__item">
+              <a href="./service.html" class="evo-mobile-menu__link">Service</a>
+            </li>
+            <li class="evo-mobile-menu__item">
+              <a href="./portfolio.html" class="evo-mobile-menu__link evo-mobile-menu__link--active">Portfolio</a>
+            </li>
+            <li class="evo-mobile-menu__item">
+              <a href="./contact.html" class="evo-mobile-menu__link">Contact</a>
+            </li>
+          </ul>
+          <div class="evo-mobile-menu__cta">
+            <button class="evo-btn evo-btn--mobile">
+              <span class="evo-btn__gradient-bg"></span>
+              <span class="evo-btn__text"><a href="./quote.html" style="color: inherit; text-decoration: none;">Get a
+                  Quote </a></span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- =================================== HERO SECTION =========================================  -->
+
+  <section class="about-hero-container">
+    <!-- Animated Background -->
+    <div class="wave-bg">
+      <div class="wave"></div>
+      <div class="wave"></div>
+      <div class="wave"></div>
+    </div>
+
+    <!-- Floating Shapes -->
+    <div class="floating-shapes">
+      <div class="shape"></div>
+      <div class="shape"></div>
+      <div class="shape"></div>
+      <div class="shape"></div>
+      <div class="shape"></div>
+    </div>
+
+    <!-- Content -->
+    <div class="hero-content">
+      <h1 class="hero-title">Portfolio</h1>
+      <div class="breadcrumb">
+        <a href="./index.html">
+          <i class="fa fa-home"></i>
+          <span>Home</span>
+        </a>
+        <div class="current">
+          <i class="fa-regular fa-circle-dot"></i>
+          <span>Portfolio</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================ PORTFOLIO SECTION =========================== -->
+
+  <section class="portfolio-section">
+    <div class="container">
+      <!-- Section Header -->
+      <div class="section-header text-center mb-5">
+        <h2 class="digi-title">Our Work</h2>
+        <div class="digi-title-bar"></div>
+        <p class="showcase-subtitle mt-3">We deliver exceptional digital solutions tailored to your business needs</p>
+      </div>
+
+      <!-- Portfolio Filter -->
+      <div class="portfolio-filter" data-aos="fade-up" data-aos-delay="200">
+        <button class="filter-btn active" data-filter="all">All Projects</button>
+        <button class="filter-btn" data-filter="web">Web Development</button>
+        <button class="filter-btn" data-filter="ui">UI/UX Design</button>
+        <button class="filter-btn" data-filter="graphic">Graphic Designer</button>
+        <button class="filter-btn" data-filter="branding">Branding</button>
+      </div>
+
+      <!-- Portfolio Grid -->
+      <div class="portfolio-grid">
+        <!-- Portfolio Item 0 -->
+        <div class="portfolio-item web" data-id="1" data-aos="zoom-in" data-aos-delay="100">
+          <div class="portfolio-card">
+            <div class="portfolio-img-container">
+              <img src="./assets/images/project/web/sms.png" alt="SMS" class="portfolio-img">
+              <div class="portfolio-overlay">
+                <div class="overlay-content">
+                  <span class="category-badge">Web Development</span>
+                  <div class="portfolio-actions">
+                    <button class="action-btn view-btn">
+                      <i class="fa-solid fa-eye"></i>
+                    </button>
+                    <button class="action-btn link-btn">
+                      <a style="color: inherit; text-decoration: none;"
+                        href="https://faizan-mati.github.io/SMS/index.html" target="_blank">
+                        <i class="fa-solid fa-link"></i>
+                      </a>
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="portfolio-info">
+              <h3 class="portfolio-title">School Management System </h3>
+              <p class="portfolio-desc">A comprehensive system for managing school operations including students,
+                teachers, and classes.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Portfolio Item 1 -->
+        <div class="portfolio-item ui" data-id="2" data-aos="zoom-in" data-aos-delay="100">
+          <div class="portfolio-card">
+            <div class="portfolio-img-container">
+              <img src="./assets/images/project/UIUX/Image Generation APP.png" alt="E-commerce Platform"
+                class="portfolio-img">
+              <div class="portfolio-overlay">
+                <div class="overlay-content">
+                  <span class="category-badge">UI/UX</span>
+                  <div class="portfolio-actions">
+                    <button class="action-btn view-btn">
+                      <i class="fa-solid fa-eye"></i>
+                    </button>
+                    <button class="action-btn link-btn">
+                      <a style="color: inherit; text-decoration: none;"
+                        href="https://www.figma.com/design/qfmXNnCIge9939n3AEaAyc/DeepLabAi?node-id=197-1177&p=f"
+                        target="_blank">
+                        <i class="fa-solid fa-link"></i>
+                      </a>
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="portfolio-info">
+              <h3 class="portfolio-title">Image Generation APP </h3>
+              <p class="portfolio-desc">AI-powered mobile app for creating digital artwork</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Portfolio Item 2 -->
+        <div class="portfolio-item branding " data-id="3" data-aos="zoom-in" data-aos-delay="200">
+          <div class="portfolio-card">
+            <div class="portfolio-img-container">
+              <img src="./assets/images/project/branding/emriates.png" alt="Food Delivery App" class="portfolio-img">
+              <div class="portfolio-overlay">
+                <div class="overlay-content">
+                  <span class="category-badge">Branding</span>
+                  <div class="portfolio-actions">
+                    <button class="action-btn view-btn">
+                      <i class="fa-solid fa-eye"></i>
+                    </button>
+                    <button class="action-btn link-btn">
+                      <a style="color: inherit; text-decoration: none;"
+                        href="https://www.behance.net/gallery/179792087/Professional-Graphic-Designer-Portfolio"
+                        target="_blank">
+                        <i class="fa-solid fa-link"></i>
+                      </a>
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="portfolio-info">
+              <h3 class="portfolio-title">Emirates Visual Identity</h3>
+              <p class="portfolio-desc">Complete brand identity design for Emirates showcasing modern aviation
+                aesthetics</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Portfolio Item 3 -->
+        <div class="portfolio-item web" data-id="4" data-aos="zoom-in" data-aos-delay="100">
+          <div class="portfolio-card">
+            <div class="portfolio-img-container">
+              <img src="./assets/images/project/web/e-commerce.png" alt="SaaS Dashboard" class="portfolio-img">
+              <div class="portfolio-overlay">
+                <div class="overlay-content">
+                  <span class="category-badge">Web Development</span>
+                  <div class="portfolio-actions">
+                    <button class="action-btn view-btn">
+                      <i class="fa-solid fa-eye"></i>
+                    </button>
+                    <button class="action-btn link-btn">
+                      <a style="color: inherit; text-decoration: none;"
+                        href="https://ahmed-web-solution.github.io/e-commerce/" target="_blank">
+                        <i class="fa-solid fa-link"></i>
+                      </a>
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="portfolio-info">
+              <h3 class="portfolio-title">E-commerce Website</h3>
+              <p class="portfolio-desc">Fully responsive online store with product browsing, cart, and checkout features
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Portfolio Item 4 -->
+        <div class="portfolio-item ui" data-id="5" data-aos="zoom-in" data-aos-delay="300">
+          <div class="portfolio-card">
+            <div class="portfolio-img-container">
+              <img src="./assets/images/project/UIUX/Recipe App.png" alt="Brand Identity Design" class="portfolio-img">
+              <div class="portfolio-overlay">
+                <div class="overlay-content">
+                  <span class="category-badge">UI/UX</span>
+                  <div class="portfolio-actions">
+                    <button class="action-btn view-btn">
+                      <i class="fa-solid fa-eye"></i>
+                    </button>
+                    <button class="action-btn link-btn">
+                      <a style="color: inherit; text-decoration: none;"
+                        href="https://www.figma.com/design/PTOyf1zA3xm50S5QUHxnkg/MyRecipe?node-id=0-1&p=f"
+                        target="_blank">
+                        <i class="fa-solid fa-link"></i>
+                      </a>
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="portfolio-info">
+              <h3 class="portfolio-title">Recipe App</h3>
+              <p class="portfolio-desc">Mobile recipe discovery platform with meal planning tools</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Portfolio Item 5 -->
+        <div class="portfolio-item ui" data-id="6" data-aos="zoom-in" data-aos-delay="200">
+          <div class="portfolio-card">
+            <div class="portfolio-img-container">
+              <img src="./assets/images/project/UIUX/Youtube Dashboard.png" alt="Fitness Tracking App"
+                class="portfolio-img">
+              <div class="portfolio-overlay">
+                <div class="overlay-content">
+                  <span class="category-badge">UI/UX</span>
+                  <div class="portfolio-actions">
+                    <button class="action-btn view-btn">
+                      <i class="fa-solid fa-eye"></i>
+                    </button>
+                    <button class="action-btn link-btn">
+                      <a style="color: inherit; text-decoration: none;"
+                        href="https://www.figma.com/design/MIeLdxR9xXyk7OJMwVoKQY/Youtube-Redesign?node-id=0-1&p=f"
+                        target="_blank">
+                        <i class="fa-solid fa-link"></i>
+                      </a>
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="portfolio-info">
+              <h3 class="portfolio-title">Youtube Dashboard</h3>
+              <p class="portfolio-desc">Analytics dashboard for tracking video performance and engagement</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Portfolio Item 6 -->
+        <div class="portfolio-item branding" data-id="7" data-aos="zoom-in" data-aos-delay="300">
+          <div class="portfolio-card">
+            <div class="portfolio-img-container">
+              <img src="./assets/images/project//branding/nayapay.png" alt="Marketing Campaign" class="portfolio-img">
+              <div class="portfolio-overlay">
+                <div class="overlay-content">
+                  <span class="category-badge">Branding</span>
+                  <div class="portfolio-actions">
+                    <button class="action-btn view-btn">
+                      <i class="fa-solid fa-eye"></i>
+                    </button>
+                    <button class="action-btn link-btn">
+                      <a style="color: inherit; text-decoration: none;"
+                        href="https://www.behance.net/gallery/179792087/Professional-Graphic-Designer-Portfolio"
+                        target="_blank">
+                        <i class="fa-solid fa-link"></i>
+                      </a>
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="portfolio-info">
+              <h3 class="portfolio-title">NayaPay Visual Identity</h3>
+              <p class="portfolio-desc">Digital payment platform branding with clean, trustworthy financial design
+                elements</p>
+            </div>
+          </div>
+        </div>
+
+
+        <!-- Portfolio Item 7 -->
+        <div class="portfolio-item graphic " data-id="8" data-aos="zoom-in" data-aos-delay="200">
+          <div class="portfolio-card">
+            <div class="portfolio-img-container">
+              <img src="./assets/images/project/ghraphic/Hunar.png" alt="Food Delivery App" class="portfolio-img">
+              <div class="portfolio-overlay">
+                <div class="overlay-content">
+                  <span class="category-badge">Graphic</span>
+                  <div class="portfolio-actions">
+                    <button class="action-btn view-btn">
+                      <i class="fa-solid fa-eye"></i>
+                    </button>
+                    <button class="action-btn link-btn">
+                      <a style="color: inherit; text-decoration: none;"
+                        href="https://www.behance.net/gallery/179792087/Professional-Graphic-Designer-Portfolio/modules/1015609677"
+                        target="_blank">
+                        <i class="fa-solid fa-link"></i>
+                      </a>
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="portfolio-info">
+              <h3 class="portfolio-title">Trifold Brochure</h3>
+              <p class="portfolio-desc">Creative graphic design solutions with modern visual storytelling elements</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Portfolio Item 8 -->
+        <div class="portfolio-item graphic" data-id="9" data-aos="zoom-in" data-aos-delay="300">
+          <div class="portfolio-card">
+            <div class="portfolio-img-container">
+              <img src="./assets/images/project/ghraphic/houzz.png" alt="Marketing Campaign" class="portfolio-img">
+              <div class="portfolio-overlay">
+                <div class="overlay-content">
+                  <span class="category-badge">Graphic</span>
+                  <div class="portfolio-actions">
+                    <button class="action-btn view-btn">
+                      <i class="fa-solid fa-eye"></i>
+                    </button>
+                    <button class="action-btn link-btn">
+                      <a style="color: inherit; text-decoration: none;"
+                        href="https://www.behance.net/gallery/195133715/Home-Decor-Tri-Fold-Brochure-Design"
+                        target="_blank">
+                        <i class="fa-solid fa-link"></i>
+                      </a>
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="portfolio-info">
+              <h3 class="portfolio-title">Trifold Brochure</h3>
+              <p class="portfolio-desc">Professional interior design graphics with contemporary aesthetic appeal</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Portfolio Item 9 -->
+        <div class="portfolio-item web" data-id="10" data-aos="zoom-in" data-aos-delay="300">
+          <div class="portfolio-card">
+            <div class="portfolio-img-container">
+              <img src="./assets/images/project/web/SmGym.png" alt="Marketing Campaign" class="portfolio-img">
+              <div class="portfolio-overlay">
+                <div class="overlay-content">
+                  <span class="category-badge">Web Development</span>
+                  <div class="portfolio-actions">
+                    <button class="action-btn view-btn">
+                      <i class="fa-solid fa-eye"></i>
+                    </button>
+                    <button class="action-btn link-btn">
+                      <a style="color: inherit; text-decoration: none;"
+                        href="https://www.behance.net/gallery/195133715/Home-Decor-Tri-Fold-Brochure-Design"
+                        target="_blank">
+                        <i class="fa-solid fa-link"></i>
+                      </a>
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="portfolio-info">
+              <h3 class="portfolio-title">SM GYM </h3>
+              <p class="portfolio-desc">Modern responsive gym website showcasing services and membership plans.</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Load More Button -->
+      <div class="text-center mt-5" data-aos="fade-up">
+        <button class="load-more-btn">
+          <span class="btn-text">Load More Projects</span>
+          <span class="btn-icon">
+            <i class="fa-solid fa-arrow-down"></i>
+          </span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Project Modal -->
+    <div class="project-modal" id="projectModal">
+      <div class="modal-overlay"></div>
+      <div class="modal-container">
+        <button class="modal-close-btn">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+        <div class="modal-content">
+          <div class="modal-header">
+            <h3 class="modal-title">Project</h3>
+            <span class="modal-category">Category</span>
+          </div>
+          <div class="modal-body">
+            <div class="modal-image">
+              <img src="./assets/images/project/ProjectManagement.jpg" alt="Project Preview" id="modalImage">
+            </div>
+            <div class="modal-details">
+              <div class="project-info">
+                <h4>Project</h4>
+                <p>ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut
+                  labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi
+                  ut aliquip ex ea commodo consequat.</p>
+
+                <h4>Technologies </h4>
+                <div class="tech-stack">
+                  <span class="tech-badge">HTML5</span>
+                  <span class="tech-badge">CSS3</span>
+                  <span class="tech-badge">JavaScript</span>
+                  <span class="tech-badge">React</span>
+                  <span class="tech-badge">Node.js</span>
+                </div>
+
+                <h4>Project Feactures</h4>
+                <ul class="project-meta">
+                  <li><strong>1.</strong><span id="modalClient">Client Name</span></li>
+                  <li><strong>2.</strong><span id="modalDuration">3 months</span></li>
+                  <li><strong>3.</strong><span id="modalDate">January 2025</span></li>
+                </ul>
+
+                <div class="modal-cta">
+                  <!-- <a href="https://www.figma.com/design/qfmXNnCIge9939n3AEaAyc/DeepLabAi?node-id=197-1177&t=iULbYQ8u7EUzhOhD-1"
+                    target="_blank" class="modal-btn primary-btn">View Live</a> -->
+                  <!-- <a href="#" class="modal-btn secondary-btn">Case Study</a> -->
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+
+
+    <!-- Floating Elements for Visual Appeal -->
+    <div class="portfolio-floating-elements">
+      <div class="floating-circle circle-1"></div>
+      <div class="floating-circle circle-2"></div>
+      <div class="floating-dot dot-1"></div>
+      <div class="floating-dot dot-2"></div>
+      <div class="floating-dot dot-3"></div>
+      <div class="floating-square square-1"></div>
+    </div>
+  </section>
+
+
+  <!-- =================================== FOOTER SECTION =========================================  -->
+
+  <div class="container shine-cta-wrapper">
+    <div class="row justify-content-center">
+      <div class="col-lg-10">
+        <div class="shine-cta">
+          <!-- Floating Elements -->
+          <div class="shine-cta__floating-elements">
+            <div class="floating-element"></div>
+            <div class="floating-element"></div>
+            <div class="floating-element"></div>
+            <div class="floating-element"></div>
+          </div>
+
+          <!-- Glow Effects -->
+          <div class="shine-cta__glow"></div>
+          <div class="shine-cta__glow"></div>
+
+          <div class="shine-cta__content">
+            <div class="row justify-content-center">
+              <div class="col-md-10 col-xl-8">
+                <h2 class="shine-cta__title">Ready to build something great?</h2>
+                <div class="about-title-bar  mb-4"></div>
+                <button class="shine-cta__btn" id="consultationBtn">
+                  <span class="shine-cta__btn-text">
+                    Discuss Your Project (Free)
+                    <svg class="shine-cta__btn-icon" width="16" height="16" viewBox="0 0 24 24" fill="none"
+                      xmlns="http://www.w3.org/2000/svg">
+                      <path d="M5 12H19M19 12L13 6M19 12L13 18" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                  </span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+  <footer class="footer">
+    <div class="container">
+      <div class="row">
+
+        <div class="col-lg-4 mb-4">
+          <div class="footer-brand" style="color: var(--navy);">
+            <a href="./index.html" style="color: inherit; text-decoration: none;">EVOTECH.STUDIO</a>
+          </div>
+
+          <div class="footer-tagline">Your dedicated partners in digital transformation. We craft innovative web,
+            design, and marketing solutions that drive sustainable growth and ensure operational excellence for
+            businesses in Karachi and worldwide.</div>
+        </div>
+
+        <!-- Company Links -->
+        <div class="col-lg-2 col-md-4 mb-4">
+          <h5>Company</h5>
+          <ul class="footer-links">
+            <li><a href="./about.html">About Us</a></li>
+            <li><a href="./service.html">Services</a></li>
+            <li><a href="./portfolio.html">Portfolio</a></li>
+          </ul>
+        </div>
+
+        <!-- Resources Links -->
+        <div class="col-lg-3 col-md-4 mb-4">
+          <h5>Resources</h5>
+          <ul class="footer-links">
+            <li><a href="./contact.html">Contact Us</a></li>
+            <li><a href="./privacyPolicy.html">Privacy Policy</a></li>
+            <li><a href="./TermsService.html">Terms of Service</a></li>
+          </ul>
+        </div>
+
+        <!-- Connect Links -->
+        <div class="col-lg-3 col-md-4 mb-4">
+          <h5>Connect</h5>
+          <ul class="footer-links">
+            <li><a href="https://www.linkedin.com/company/evotech-studio" target="_blank">LinkedIn</a></li>
+            <li><a href="https://www.instagram.com/evotechstudio?igsh=MXhzZm80ZWluZGFkMA=="
+                target="_blank">Instagram</a></li>
+            <li><a href="https://www.facebook.com/share/1CK7o8n4tr/" target="_blank">Facebook</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Footer Bottom -->
+      <div class="footer-bottom">
+        <div class="row align-items-center">
+          <div class="col-md-6">
+            <span>© 2025 EvoTech Studio. Karachi, Pakistan. All Rights Reserved.</span>
+          </div>
+          <div class="col-md-6 text-md-end">
+            <div class="footer-social-icons">
+              <a href="https://www.facebook.com/share/1CK7o8n4tr/" target="_blank"><i class="bi bi-facebook"></i></a>
+              <a href="https://www.linkedin.com/company/evotech-studio" target="_blank"><i
+                  class="bi bi-linkedin"></i></a>
+              <a href="https://www.instagram.com/evotechstudio?igsh=MXhzZm80ZWluZGFkMA==" target="_blank"><i
+                  class="bi bi-instagram"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+
+
+  <!-- =================================== FLOTING ICON SECTION =========================================  -->
+
+  <div class="contact-toggle">
+    <div class="contact-icons">
+      <a href="https://wa.me/923243354583?text=Hello%20Faizan%2C%20I%20am%20interested%20in%20your%20services."
+        target="_blank" class="contact-icon whatsapp" title="WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+      </a>
+      <a href="mailto:faizanmatee@gmail.com?subject=Service%20Inquiry&body=Hello%20Faizan%2C%0A%0AI%20would%20like%20to%20inquire%20about%20your%20services.%20Please%20provide%20more%20details.%0A%0ARegards%2C"
+        class="contact-icon email" title="Email">
+        <i class="fas fa-envelope"></i>
+      </a>
+      <a href="tel:+923243354583" class="contact-icon phone" title="Call">
+        <i class="fas fa-phone-alt"></i>
+      </a>
+    </div>
+    <button class="main-contact-btn" id="toggleContact">
+      <i class="fas fa-comment-dots"></i>
+    </button>
+  </div>
+
+
+
+
+  <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="./assets/js/script.js"></script>
+  <script src="./assets/js/service.js"></script>
+  <script src="./assets/js/about.js"></script>
+  <script src="./assets/js/portfolio.js"></script>
+
+</body>
+
+</html>

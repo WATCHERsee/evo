@@ -1,0 +1,630 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="icon" href="./assets/images/Logo.png" type="image/png">
+
+    <title>EVO TECH STUDIO</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+        crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+        integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.2/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="./assets/css/about.css">
+    <link rel="stylesheet" href="./assets/css/style.css">
+
+
+</head>
+
+<body>
+
+
+    <!-- =================================== NAVBAR SECTION =========================================  -->
+
+    <nav class="evo-navbar">
+        <div class="evo-navbar__container">
+            <!-- Logo -->
+            <a href="./index.html" class="evo-navbar__logo">
+                <img src="./assets/images/Logo.png" alt="EVO TECH STUDIO" />
+            </a>
+
+            <!-- Main Navigation -->
+            <div class="evo-navbar__menu">
+                <ul class="evo-navbar__links">
+                    <li class="evo-navbar__item">
+                        <a href="./index.html" class="evo-navbar__link">
+                            <span class="evo-navbar__link-text">Home</span>
+                            <span class="evo-navbar__link-indicator"></span>
+                        </a>
+                    </li>
+                    <li class="evo-navbar__item">
+                        <a href="./about.html" class="evo-navbar__link evo-navbar__link--active">
+                            <span class="evo-navbar__link-text">About us</span>
+                            <span class="evo-navbar__link-indicator"></span>
+                        </a>
+                    </li>
+                    <li class="evo-navbar__item">
+                        <a href="./service.html" class="evo-navbar__link">
+                            <span class="evo-navbar__link-text">Service</span>
+                            <span class="evo-navbar__link-indicator"></span>
+                        </a>
+                    </li>
+                    <li class="evo-navbar__item">
+                        <a href="./portfolio.html" class="evo-navbar__link">
+                            <span class="evo-navbar__link-text">Portfolio</span>
+                            <span class="evo-navbar__link-indicator"></span>
+                        </a>
+                    </li>
+                    <li class="evo-navbar__item">
+                        <a href="./contact.html" class="evo-navbar__link">
+                            <span class="evo-navbar__link-text">Contact</span>
+                            <span class="evo-navbar__link-indicator"></span>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- CTA Button -->
+            <div class="evo-navbar__cta">
+                <button class="evo-btn">
+                    <span class="evo-btn__gradient-bg"></span>
+                    <span class="evo-btn__text"><a href="./quote.html"
+                            style="color: inherit; text-decoration: none;">Get a Quote </a></span>
+                    <span class="evo-btn__icon">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M5 12H19M19 12L12 5M19 12L12 19" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                    </span>
+                </button>
+            </div>
+
+            <!-- Mobile Toggle -->
+            <button class="evo-navbar__toggle" type="button" aria-label="Toggle menu">
+                <span class="evo-navbar__toggle-line"></span>
+                <span class="evo-navbar__toggle-line"></span>
+                <span class="evo-navbar__toggle-line"></span>
+            </button>
+
+            <!-- Mobile Menu -->
+            <div class="evo-mobile-menu">
+                <div class="evo-mobile-menu__header">
+                    <h3 class="evo-mobile-menu__title"></h3>
+                    <button class="evo-mobile-menu__close" aria-label="Close menu">
+                        <!-- <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M18 6L6 18M6 6L18 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round" />
+            </svg> -->
+                    </button>
+                </div>
+                <div class="evo-mobile-menu__body">
+                    <ul class="evo-mobile-menu__links">
+                        <li class="evo-mobile-menu__item">
+                            <a href="./index.html" class="evo-mobile-menu__link">Home</a>
+                        </li>
+                        <li class="evo-mobile-menu__item">
+                            <a href="./about.html" class="evo-mobile-menu__link evo-mobile-menu__link--active">About
+                                us</a>
+                        </li>
+                        <li class="evo-mobile-menu__item">
+                            <a href="./service.html" class="evo-mobile-menu__link">Service</a>
+                        </li>
+                        <li class="evo-mobile-menu__item">
+                            <a href="./portfolio.html" class="evo-mobile-menu__link">Portfolio</a>
+                        </li>
+                        <li class="evo-mobile-menu__item">
+                            <a href="./contact.html" class="evo-mobile-menu__link">Contact</a>
+                        </li>
+                    </ul>
+                    <div class="evo-mobile-menu__cta">
+                        <button class="evo-btn evo-btn--mobile">
+                            <span class="evo-btn__gradient-bg"></span>
+                            <span class="evo-btn__text"><a href="./quote.html"
+                                    style="color: inherit; text-decoration: none;">Get a Quote </a></span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+    <!-- =================================== HERO SECTION =========================================  -->
+
+    <section class="about-hero-container">
+        <!-- Animated Background -->
+        <div class="wave-bg">
+            <div class="wave"></div>
+            <div class="wave"></div>
+            <div class="wave"></div>
+        </div>
+
+        <!-- Floating Shapes -->
+        <div class="floating-shapes">
+            <div class="shape"></div>
+            <div class="shape"></div>
+            <div class="shape"></div>
+            <div class="shape"></div>
+            <div class="shape"></div>
+        </div>
+
+        <!-- Content -->
+        <div class="hero-content">
+            <h1 class="hero-title">About Us</h1>
+            <div class="breadcrumb">
+                <a href="./index.html">
+                    <i class="fa fa-home"></i>
+                    <span>Home</span>
+                </a>
+                <div class="current">
+                    <i class="fa-regular fa-circle-dot"></i>
+                    <span>About Us</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =================================== ABOUT US SECTION =========================================  -->
+
+    <section class="about-section">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6" data-aos="fade-right" data-aos-duration="1000">
+                    <div class="about-img-container mt-3">
+                        <img src="./assets/images/section/4-1.png" alt="About Us" class="about-img">
+                    </div>
+                </div>
+                <div class="col-lg-6 about-content" data-aos="fade-right" data-aos-duration="1000" data-aos-delay="200">
+                    <h2 class="about-section-title mt-lg-5 pt-lg-5 mt-md-5 pt-md-5">About Us
+                        <div style="margin-left: 0;" class="about-title-bar mt-2"></div>
+                    </h2>
+
+                    <p class="lead mb-4">We're a team of <span class="highlight">passionate innovators</span> dedicated
+                        to transforming ideas into reality.</p>
+                    <p class="mb-4">EvoTech Studio, established two years ago, is a dynamic company transforming ideas
+                        into digital reality. We're energized by newly serving clients, bringing fresh perspectives and
+                        dedicated partnership from day one.
+                        <br>
+                        <br>
+                        Our strength is our team: 10+ professionals whose collective prior experience. This blend of
+                        seasoned expertise and our company's innovative drive ensures impactful solutions.
+                        <br>
+                        <br>
+
+                        As passionate innovators, we push boundaries to deliver extraordinary, tailored results. Our
+                        commitment is to excellence and understanding your unique goals. Let's build the future
+                        together.
+                    </p>
+
+                    <!-- <div class="row mt-5">
+                        <div class="col-md-4 mb-3 mb-md-0">
+                            <div class="counter-box" data-aos="zoom-in" data-aos-delay="300">
+                                <div class="counter-number">10+</div>
+                                <div class="counter-text">Years Experience</div>
+                            </div>
+                        </div>
+                        <div class="col-md-4 mb-3 mb-md-0">
+                            <div class="counter-box" data-aos="zoom-in" data-aos-delay="400">
+                                <div class="counter-number">500+</div>
+                                <div class="counter-text">Projects Completed</div>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="counter-box" data-aos="zoom-in" data-aos-delay="500">
+                                <div class="counter-number">50+</div>
+                                <div class="counter-text">Team Members</div>
+                            </div>
+                        </div>
+                    </div> -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =================================== MISSION VISSION SECTION =========================================  -->
+
+    <section class="mission-section">
+        <div class="container">
+            <div class="heading-section">
+                <h1 class="text-center mt-5" data-aos="fade-up">Purpose & Promise
+                    <div class="mission-title-bar mt-2"></div>
+                </h1>
+            </div>
+            <div class="row mt-5">
+                <div class="col-lg-4" data-aos="fade-up" data-aos-duration="1000">
+                    <div class="card mission-card">
+                        <div class="card-front">
+                            <div class="card-icon floating">
+                                <i class="fas fa-bullseye">🎯</i>
+                            </div>
+                            <h3 class="fw-bold">OUR MISSION</h3>
+                        </div>
+                        <div class="card-back">
+                            <h3 class="fw-bold">OUR MISSION</h3>
+                            <p>To empower businesses and individuals with innovative digital solutions that drive
+                                growth, create lasting value, and reflect our unwavering commitment to excellence.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="200">
+                    <div class="card vision-card">
+                        <div class="card-front">
+                            <div class="card-icon floating">
+                                <i class="fas fa-eye">👁️</i>
+                            </div>
+                            <h3 class="fw-bold">OUR VISSION</h3>
+                        </div>
+                        <div class="card-back">
+                            <h3 class="fw-bold">OUR VISSION</h3>
+                            <p>To be a recognized leader in digital innovation, shaping impactful online experiences and
+                                empowering our clients to thrive in a connected world.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="400">
+                    <div class="card values-card">
+                        <div class="card-front">
+                            <div class="card-icon floating">
+                                <i class="fas fa-heart">❤️</i>
+                            </div>
+                            <h3 class="fw-bold">OUR VALUES</h3>
+                        </div>
+                        <div class="card-back">
+                            <h3 class="fw-bold">OUR VALUES</h3>
+                            <p>We are driven by Innovation, Excellence, Client Success, Integrity, and Collaboration.
+                                These foundational principles guide every action we take, ensuring we deliver
+                                exceptional work</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- =================================== CORE SECTION =========================================  -->
+
+            <div class="row mt-4">
+                <div class="col-lg-12" data-aos="fade-up" data-aos-delay="600">
+                    <div class="card p-4">
+                        <div class="row align-items-center">
+                            <div class="col-md-4 text-center mb-md-0 mb-4">
+                                <div class="card-icon" style="background-color: var(--navy);">
+                                    <i class="fas fa-star">⭐</i>
+                                </div>
+                                <h3 class="fw-bold">CORE PRINCIPLE</h3>
+                            </div>
+
+                            <div class="col-md-8">
+                                <div class="value-item" data-aos="fade-right" data-aos-delay="700">
+                                    <div class="value-icon" style="background-color: var(--navy);">
+                                        <i class="fas fa-check">✓</i>
+                                    </div>
+                                    <div class="value-text">
+                                        <h5 class="mb-0">Customer-Centric</h5>
+                                        <p class="mb-0 small">We put our customers first in everything we do</p>
+                                    </div>
+                                </div>
+                                <div class="value-item" data-aos="fade-right" data-aos-delay="800">
+                                    <div class="value-icon" style="background-color: var(--blue);">
+                                        <i class="fas fa-check">✓</i>
+                                    </div>
+                                    <div class="value-text">
+                                        <h5 class="mb-0">Teamwork</h5>
+                                        <p class="mb-0 small">We achieve more by working together</p>
+                                    </div>
+                                </div>
+                                <div class="value-item" data-aos="fade-right" data-aos-delay="900">
+                                    <div class="value-icon" style="background-color: var(--light-blue);">
+                                        <i class="fas fa-check">✓</i>
+                                    </div>
+                                    <div class="value-text">
+                                        <h5 class="mb-0">Sustainability</h5>
+                                        <p class="mb-0 small">We create solutions with the future in mind</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =================================== TEAM SECTION =========================================  -->
+
+    <section class="team-section">
+        <div class="accent-shape shape-1"></div>
+        <div class="accent-shape shape-2"></div>
+        <div class="accent-shape shape-3"></div>
+        <div class="decoration-line"></div>
+
+        <div class="container">
+            <div class="team-heading-section text-center" data-aos="fade-up">
+                <h2 class="about-section-title mt-md-5 pt-md-5">Our Amazing Team
+                    <div class="about-title-bar mt-2"></div>
+                </h2>
+                <p class="team-description">Meet our talented professionals who are dedicated to bringing innovation and
+                    excellence to every project we undertake.</p>
+            </div>
+
+            <div class="row team-container">
+                <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="100">
+                    <div class="team-member">
+                        <div class="member-image-container">
+                            <img src="./assets/images/team/faizan.jpeg" alt="Faizan Mati" class="member-image">
+                            <div class="social-icons">
+                                <a href="https://pk.linkedin.com/in/faizan-mati" target="_blank" class="social-icon"><i
+                                        class="fab fa-linkedin-in"></i></a>
+                                <a href="https://github.com/faizan-mati" target="_blank" class="social-icon"><i
+                                        class="fab fa-github"></i></a>
+                                <a href="https://www.instagram.com/faizan_mati/" target="_blank" class="social-icon"><i
+                                        class="fab fa-instagram"></i></a>
+                            </div>
+                        </div>
+                        <div class="team-member-content">
+                            <div class="highlight-bar"></div>
+                            <h4 class="member-name">Faizan Mati</h4>
+                            <span class="member-position">Founder & Developer</span>
+                            <p class="member-bio">Faizan is a passionate web developer with expertise in creating
+                                responsive, user-friendly websites and applications using modern web technologies.</p>
+                            <div class="experience-badge">2+ Years Experience</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="200">
+                    <div class="team-member">
+                        <div class="member-image-container">
+                            <img src="./assets/images/team/sameed.jpeg" alt="Michael Chen" class="member-image">
+                            <div class="social-icons">
+                                <a href="https://www.linkedin.com/in/muhammad-sameed-shah" target="_blank"
+                                    class="social-icon"><i class="fab fa-linkedin-in"></i></a>
+                                <a href="https://www.instagram.com/mr_sameed.pro/" target="_blank"
+                                    class="social-icon"><i class="fab fa-instagram"></i></a>
+                                <a href="https://github.com/Sameedshah" target="_blank" class="social-icon"><i
+                                        class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                        <div class="team-member-content">
+                            <div class="highlight-bar"></div>
+                            <h4 class="member-name">Sameed Shah</h4>
+                            <span class="member-position">Marketing Lead</span>
+                            <p class="member-bio">Sameed excels at managing social media strategies and driving client
+                                engagement through effective lead generation.</p>
+                            <div class="experience-badge">1+ Years Experience</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="300">
+                    <div class="team-member">
+                        <div class="member-image-container">
+                            <img src="./assets/images/team/noman.jpeg" alt="Jessica Rivera" class="member-image">
+                            <div class="social-icons">
+                                <a href="https://www.linkedin.com/in/nauman001?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"
+                                    target="_blank" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
+                                <a href="https://www.instagram.com/naumankhan010?igsh=OGxlMWE1dndsbTFy" target="_blank"
+                                    class="social-icon"><i class="fab fa-instagram"></i></a>
+                                <a href="https://www.behance.net/naumankhan001" target="_blank" class="social-icon"><i
+                                        class="fab fa-behance"></i></a>
+                            </div>
+                        </div>
+                        <div class="team-member-content">
+                            <div class="highlight-bar"></div>
+                            <h4 class="member-name">Nauman</h4>
+                            <span class="member-position">Graphic Designer</span>
+                            <p class="member-bio">Nauman is a pro-level graphic designer known for delivering visually
+                                compelling and brand-aligned creative assets.</p>
+                            <div class="experience-badge">3+ Years Experience</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="400">
+                    <div class="team-member">
+                        <div class="member-image-container">
+                            <img src="./assets/images/team/adnan.jpeg" alt="David Thompson" class="member-image">
+                            <div class="social-icons">
+                                <a href="https://www.linkedin.com/in/raja-adnan-ahmed-853a34361?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"
+                                    target="_blank" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
+                                <a href="https://www.instagram.com/rajaadnanahmedevo?igsh=YzljYTk1ODg3Zg=="
+                                    target="_blank" class="social-icon"><i class="fab fa-instagram"></i></a>
+                                <a href="https://github.com/WATCHERsee" target="_blank" class="social-icon"><i
+                                        class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                        <div class="team-member-content">
+                            <div class="highlight-bar"></div>
+                            <h4 class="member-name">Raja Adnan</h4>
+                            <span class="member-position">Sales Lead</span>
+                            <p class="member-bio">Raja leads our projects with a collaborative spirit, ensuring timely
+                                delivery and high client satisfaction through strong team coordination and attention to
+                                detail.</p>
+                            <div class="experience-badge">1+ Years Experience</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="400">
+                    <div class="team-member">
+                        <div class="member-image-container">
+                            <img src="./assets/images/team/talha.jpg" alt="David Thompson" class="member-image">
+                            <div class="social-icons">
+                                <a href=""
+                                    target="_blank" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
+                                <a href=""
+                                    target="_blank" class="social-icon"><i class="fab fa-instagram"></i></a>
+                                <a href="" target="_blank" class="social-icon"><i
+                                        class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                        <div class="team-member-content">
+                            <div class="highlight-bar"></div>
+                            <h4 class="member-name">Talha</h4>
+                            <span class="member-position">UI/UX Designer</span>
+                            <p class="member-bio">Talha crafts intuitive and engaging user experiences, combining modern
+                                design trends with a deep understanding of user behavior to enhance product usability.</p>
+                            <div class="experience-badge">1.5+ Years Experience</div>
+                        </div>
+                    </div>
+                </div>
+
+
+            </div>
+        </div>
+    </section>
+
+    <!-- =================================== FOOTER SECTION =========================================  -->
+
+    <div class="container shine-cta-wrapper">
+        <div class="row justify-content-center">
+            <div class="col-lg-10">
+                <div class="shine-cta">
+                    <!-- Floating Elements -->
+                    <div class="shine-cta__floating-elements">
+                        <div class="floating-element"></div>
+                        <div class="floating-element"></div>
+                        <div class="floating-element"></div>
+                        <div class="floating-element"></div>
+                    </div>
+
+                    <!-- Glow Effects -->
+                    <div class="shine-cta__glow"></div>
+                    <div class="shine-cta__glow"></div>
+
+                    <div class="shine-cta__content">
+                        <div class="row justify-content-center">
+                            <div class="col-md-10 col-xl-8">
+                                <h2 class="shine-cta__title">Ready to build something great?</h2>
+                                <div class="about-title-bar  mb-4"></div>
+                                <button class="shine-cta__btn" id="consultationBtn">
+                                    <span class="shine-cta__btn-text">
+                                        Discuss Your Project (Free)
+                                        <svg class="shine-cta__btn-icon" width="16" height="16" viewBox="0 0 24 24"
+                                            fill="none" xmlns="http://www.w3.org/2000/svg">
+                                            <path d="M5 12H19M19 12L13 6M19 12L13 18" stroke="currentColor"
+                                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                                        </svg>
+                                    </span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+
+                <div class="col-lg-4 mb-4">
+                    <div class="footer-brand" style="color: var(--navy);">
+                        <a href="./index.html" style="color: inherit; text-decoration: none;">EVOTECH.STUDIO</a>
+                    </div>
+
+                    <div class="footer-tagline">Your dedicated partners in digital transformation. We craft innovative
+                        web,
+                        design, and marketing solutions that drive sustainable growth and ensure operational excellence
+                        for
+                        businesses in Karachi and worldwide.</div>
+                </div>
+
+                <!-- Company Links -->
+                <div class="col-lg-2 col-md-4 mb-4">
+                    <h5>Company</h5>
+                    <ul class="footer-links">
+                        <li><a href="./about.html">About Us</a></li>
+                        <li><a href="./service.html">Services</a></li>
+                        <li><a href="./portfolio.html">Portfolio</a></li>
+                    </ul>
+                </div>
+
+                <!-- Resources Links -->
+                <div class="col-lg-3 col-md-4 mb-4">
+                    <h5>Resources</h5>
+                    <ul class="footer-links">
+                        <li><a href="./contact.html">Contact Us</a></li>
+                        <li><a href="./privacyPolicy.html">Privacy Policy</a></li>
+                        <li><a href="./TermsService.html">Terms of Service</a></li>
+                    </ul>
+                </div>
+
+                <!-- Connect Links -->
+                <div class="col-lg-3 col-md-4 mb-4">
+                    <h5>Connect</h5>
+                    <ul class="footer-links">
+                        <li><a href="https://www.linkedin.com/company/evotech-studio" target="_blank">LinkedIn</a></li>
+                        <li><a href="https://www.instagram.com/evotechstudio?igsh=MXhzZm80ZWluZGFkMA=="
+                                target="_blank">Instagram</a></li>
+                        <li><a href="https://www.facebook.com/share/1CK7o8n4tr/" target="_blank">Facebook</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Footer Bottom -->
+            <div class="footer-bottom">
+                <div class="row align-items-center">
+                    <div class="col-md-6">
+                        <span>© 2025 EvoTech Studio. Karachi, Pakistan. All Rights Reserved.</span>
+                    </div>
+                    <div class="col-md-6 text-md-end">
+                        <div class="footer-social-icons">
+                            <a href="https://www.facebook.com/share/1CK7o8n4tr/" target="_blank"><i
+                                    class="bi bi-facebook"></i></a>
+                            <a href="https://www.linkedin.com/company/evotech-studio" target="_blank"><i
+                                    class="bi bi-linkedin"></i></a>
+                            <a href="https://www.instagram.com/evotechstudio?igsh=MXhzZm80ZWluZGFkMA=="
+                                target="_blank"><i class="bi bi-instagram"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- =================================== FLOTING ICON SECTION =========================================  -->
+
+    <div class="contact-toggle">
+        <div class="contact-icons">
+            <a href="https://wa.me/923243354583?text=Hello%20Faizan%2C%20I%20am%20interested%20in%20your%20services."
+                target="_blank" class="contact-icon whatsapp" title="WhatsApp">
+                <i class="fab fa-whatsapp"></i>
+            </a>
+            <a href="mailto:faizanmatee@gmail.com?subject=Service%20Inquiry&body=Hello%20Faizan%2C%0A%0AI%20would%20like%20to%20inquire%20about%20your%20services.%20Please%20provide%20more%20details.%0A%0ARegards%2C"
+                class="contact-icon email" title="Email">
+                <i class="fas fa-envelope"></i>
+            </a>
+            <a href="tel:+923243354583" class="contact-icon phone" title="Call">
+                <i class="fas fa-phone-alt"></i>
+            </a>
+        </div>
+        <button class="main-contact-btn" id="toggleContact">
+            <i class="fas fa-comment-dots"></i>
+        </button>
+    </div>
+
+
+    <script src="./assets/js/about.js"></script>
+    <script src="./assets/js/script.js"></script>
+
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/js/all.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+
+</body>
+
+</html>

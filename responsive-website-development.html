@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="icon" href="./assets/images/Logo.png" type="image/png">
+
+  <title>Responsive Website Development Karachi | EvoTech Studio</title>
+  <meta name="description" content="Professional responsive website development in Karachi. Custom mobile-friendly websites with fast loading, SEO optimization & modern design. Get your quote today!">
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+    crossorigin="anonymous"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.2/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+  <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+
+  <link rel="stylesheet" href="./assets/css/about.css">
+  <link rel="stylesheet" href="./assets/css/style.css">
+  <link rel="stylesheet" href="./assets/css/service.css">
+  <link rel="stylesheet" href="./assets/css/responsive-service.css">
+
+</head>
+
+<body>
+
+  <!-- =================================== NAVBAR SECTION =========================================  -->
+
+  <nav class="evo-navbar">
+    <div class="evo-navbar__container">
+      <!-- Logo -->
+      <a href="./index.html" class="evo-navbar__logo">
+        <img src="./assets/images/Logo.png" alt="EVO TECH STUDIO" />
+      </a>
+
+      <!-- Main Navigation -->
+      <div class="evo-navbar__menu">
+        <ul class="evo-navbar__links">
+          <li class="evo-navbar__item">
+            <a href="./index.html" class="evo-navbar__link">
+              <span class="evo-navbar__link-text">Home</span>
+              <span class="evo-navbar__link-indicator"></span>
+            </a>
+          </li>
+          <li class="evo-navbar__item">
+            <a href="./about.html" class="evo-navbar__link">
+              <span class="evo-navbar__link-text">About us</span>
+              <span class="evo-navbar__link-indicator"></span>
+            </a>
+          </li>
+          <li class="evo-navbar__item">
+            <a href="./service.html" class="evo-navbar__link evo-navbar__link--active">
+              <span class="evo-navbar__link-text">Service</span>
+              <span class="evo-navbar__link-indicator"></span>
+            </a>
+          </li>
+          <li class="evo-navbar__item">
+            <a href="./portfolio.html" class="evo-navbar__link">
+              <span class="evo-navbar__link-text">Portfolio</span>
+              <span class="evo-navbar__link-indicator"></span>
+            </a>
+          </li>
+          <li class="evo-navbar__item">
+            <a href="./contact.html" class="evo-navbar__link">
+              <span class="evo-navbar__link-text">Contact</span>
+              <span class="evo-navbar__link-indicator"></span>
+            </a>
+          </li>
+        </ul>
+      </div>
+
+      <!-- CTA Button -->
+      <div class="evo-navbar__cta">
+        <button class="evo-btn">
+          <span class="evo-btn__gradient-bg"></span>
+          <span class="evo-btn__text"><a href="./quote.html" style="color: inherit; text-decoration: none;">Get a Quote
+            </a></span>
+          <span class="evo-btn__icon">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M5 12H19M19 12L12 5M19 12L12 19" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round" />
+            </svg>
+          </span>
+        </button>
+      </div>
+
+      <!-- Mobile Toggle -->
+      <button class="evo-navbar__toggle" type="button" aria-label="Toggle menu">
+        <span class="evo-navbar__toggle-line"></span>
+        <span class="evo-navbar__toggle-line"></span>
+        <span class="evo-navbar__toggle-line"></span>
+      </button>
+
+      <!-- Mobile Menu -->
+      <div class="evo-mobile-menu">
+        <div class="evo-mobile-menu__header">
+          <h3 class="evo-mobile-menu__title"></h3>
+          <button class="evo-mobile-menu__close" aria-label="Close menu">
+          </button>
+        </div>
+        <div class="evo-mobile-menu__body">
+          <ul class="evo-mobile-menu__links">
+            <li class="evo-mobile-menu__item">
+              <a href="./index.html" class="evo-mobile-menu__link">Home</a>
+            </li>
+            <li class="evo-mobile-menu__item">
+              <a href="./about.html" class="evo-mobile-menu__link">About us</a>
+            </li>
+            <li class="evo-mobile-menu__item">
+              <a href="./service.html" class="evo-mobile-menu__link evo-mobile-menu__link--active">Service</a>
+            </li>
+            <li class="evo-mobile-menu__item">
+              <a href="./portfolio.html" class="evo-mobile-menu__link">Portfolio</a>
+            </li>
+            <li class="evo-mobile-menu__item">
+              <a href="./contact.html" class="evo-mobile-menu__link">Contact</a>
+            </li>
+          </ul>
+          <div class="evo-mobile-menu__cta">
+            <button class="evo-btn evo-btn--mobile">
+              <span class="evo-btn__gradient-bg"></span>
+              <span class="evo-btn__text"><a href="./quote.html" style="color: inherit; text-decoration: none;">Get a
+                  Quote </a></span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- =================================== HERO SECTION =========================================  -->
+
+  <section class="about-hero-container">
+    <!-- Animated Background -->
+    <div class="wave-bg">
+      <div class="wave"></div>
+      <div class="wave"></div>
+      <div class="wave"></div>
+    </div>
+
+    <!-- Floating Shapes -->
+    <div class="floating-shapes">
+      <div class="shape"></div>
+      <div class="shape"></div>
+      <div class="shape"></div>
+      <div class="shape"></div>
+      <div class="shape"></div>
+    </div>
+
+    <!-- Content -->
+    <div class="hero-content">
+      <h1 class="hero-title">Responsive Website Development in Karachi</h1>
+      <div class="breadcrumb">
+        <a href="./index.html">
+          <i class="fa fa-home"></i>
+          <span>Home</span>
+        </a>
+        <a href="./service.html">
+          <i class="fa-regular fa-circle-dot"></i>
+          <span>Services</span>
+        </a>
+        <div class="current">
+          <i class="fa-regular fa-circle-dot"></i>
+          <span>Responsive Website Development</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================ SERVICE DETAIL SECTION =========================== -->
+
+  <section class="service-detail-section mt-5">
+    <div class="container">
+      
+      <!-- Service Introduction -->
+      <div class="row mb-5">
+        <div class="col-lg-8 mx-auto text-center">
+          <h2 class="digi-title">Professional Responsive Website Development</h2>
+          <div class="digi-title-bar"></div>
+          <p class="service-intro mt-4">
+            Transform your business with custom responsive websites that deliver exceptional user experiences across all devices. Our expert web development team in Karachi creates fast, secure, and SEO-optimized websites that drive results and grow your online presence.
+          </p>
+        </div>
+      </div>
+
+      <!-- Service Features -->
+      <div class="row g-4 mb-5">
+        <div class="col-lg-6">
+          <div class="service-feature-card">
+            <div class="feature-icon">
+              <i class="fas fa-mobile-alt"></i>
+            </div>
+            <h4>Mobile-First Design</h4>
+            <p>Every website we build is designed mobile-first, ensuring perfect functionality and beautiful appearance on smartphones, tablets, and desktops. Your users get a seamless experience regardless of their device.</p>
+          </div>
+        </div>
+        
+        <div class="col-lg-6">
+          <div class="service-feature-card">
+            <div class="feature-icon">
+              <i class="fas fa-tachometer-alt"></i>
+            </div>
+            <h4>Lightning-Fast Performance</h4>
+            <p>Our responsive websites are optimized for speed with clean code, compressed images, and efficient loading techniques. Fast websites improve user experience and search engine rankings.</p>
+          </div>
+        </div>
+        
+        <div class="col-lg-6">
+          <div class="service-feature-card">
+            <div class="feature-icon">
+              <i class="fas fa-search"></i>
+            </div>
+            <h4>SEO-Optimized Structure</h4>
+            <p>Built with search engine optimization in mind, our responsive websites include proper meta tags, structured data, and clean HTML markup to help your business rank higher in search results.</p>
+          </div>
+        </div>
+        
+        <div class="col-lg-6">
+          <div class="service-feature-card">
+            <div class="feature-icon">
+              <i class="fas fa-shield-alt"></i>
+            </div>
+            <h4>Secure & Reliable</h4>
+            <p>Security is paramount in our development process. We implement best practices for web security, SSL certificates, and regular updates to keep your website safe from threats.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Service Process -->
+      <div class="row mb-5">
+        <div class="col-12">
+          <h3 class="section-subtitle text-center mb-4">Our Development Process</h3>
+          <div class="process-steps">
+            <div class="row g-4">
+              <div class="col-md-3">
+                <div class="process-step">
+                  <div class="step-number">01</div>
+                  <h5>Discovery & Planning</h5>
+                  <p>We analyze your business requirements, target audience, and goals to create a comprehensive development strategy.</p>
+                </div>
+              </div>
+              
+              <div class="col-md-3">
+                <div class="process-step">
+                  <div class="step-number">02</div>
+                  <h5>Design & Wireframing</h5>
+                  <p>Our designers create responsive wireframes and mockups that ensure optimal user experience across all devices.</p>
+                </div>
+              </div>
+              
+              <div class="col-md-3">
+                <div class="process-step">
+                  <div class="step-number">03</div>
+                  <h5>Development & Testing</h5>
+                  <p>We build your responsive website using modern technologies and conduct thorough testing on multiple devices and browsers.</p>
+                </div>
+              </div>
+              
+              <div class="col-md-3">
+                <div class="process-step">
+                  <div class="step-number">04</div>
+                  <h5>Launch & Support</h5>
+                  <p>After final approval, we launch your website and provide ongoing maintenance and support to ensure optimal performance.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Technologies Used -->
+      <div class="row mb-5">
+        <div class="col-12">
+          <h3 class="section-subtitle text-center mb-4">Technologies We Use</h3>
+          <div class="tech-grid">
+            <div class="row g-3 justify-content-center">
+              <div class="col-md-2 col-4">
+                <div class="tech-item">
+                  <i class="fab fa-html5"></i>
+                  <span>HTML5</span>
+                </div>
+              </div>
+              <div class="col-md-2 col-4">
+                <div class="tech-item">
+                  <i class="fab fa-css3-alt"></i>
+                  <span>CSS3</span>
+                </div>
+              </div>
+              <div class="col-md-2 col-4">
+                <div class="tech-item">
+                  <i class="fab fa-js-square"></i>
+                  <span>JavaScript</span>
+                </div>
+              </div>
+              <div class="col-md-2 col-4">
+                <div class="tech-item">
+                  <i class="fab fa-react"></i>
+                  <span>React</span>
+                </div>
+              </div>
+              <div class="col-md-2 col-4">
+                <div class="tech-item">
+                  <i class="fab fa-bootstrap"></i>
+                  <span>Bootstrap</span>
+                </div>
+              </div>
+              <div class="col-md-2 col-4">
+                <div class="tech-item">
+                  <i class="fab fa-wordpress"></i>
+                  <span>WordPress</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FAQ Section -->
+  <section class="faq-section py-5 bg-light">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-8 mx-auto">
+          <h3 class="section-subtitle text-center mb-5">Frequently Asked Questions</h3>
+          
+          <div class="accordion" id="faqAccordion">
+            <div class="accordion-item">
+              <h4 class="accordion-header">
+                <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq1">
+                  What is responsive website development?
+                </button>
+              </h4>
+              <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+                <div class="accordion-body">
+                  Responsive website development creates websites that automatically adapt to different screen sizes and devices. This ensures your website looks and functions perfectly on desktops, tablets, and smartphones, providing an optimal user experience for all visitors.
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <h4 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2">
+                  How long does it take to develop a responsive website?
+                </button>
+              </h4>
+              <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                <div class="accordion-body">
+                  The timeline depends on your website's complexity and requirements. A basic responsive website typically takes 2-4 weeks, while more complex sites with custom features may take 6-12 weeks. We provide detailed timelines during our initial consultation.
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <h4 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3">
+                  Do you provide ongoing maintenance for responsive websites?
+                </button>
+              </h4>
+              <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                <div class="accordion-body">
+                  Yes, we offer comprehensive maintenance packages including security updates, content updates, performance monitoring, and technical support. Our maintenance services ensure your responsive website continues to perform optimally and stays secure.
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <h4 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq4">
+                  Will my responsive website be SEO-friendly?
+                </button>
+              </h4>
+              <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                <div class="accordion-body">
+                  Absolutely! All our responsive websites are built with SEO best practices including proper meta tags, structured data, fast loading speeds, and mobile-friendly design. We also provide basic SEO optimization to help your website rank better in search engines.
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <h4 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq5">
+                  Can you redesign my existing website to be responsive?
+                </button>
+              </h4>
+              <div id="faq5" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                <div class="accordion-body">
+                  Yes, we specialize in converting existing websites to responsive designs. We can either redesign your current website or rebuild it from scratch with a modern, responsive framework while preserving your content and brand identity.
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Section -->
+  <div class="container shine-cta-wrapper">
+    <div class="row justify-content-center">
+      <div class="col-lg-10">
+        <div class="shine-cta">
+          <!-- Floating Elements -->
+          <div class="shine-cta__floating-elements">
+            <div class="floating-element"></div>
+            <div class="floating-element"></div>
+            <div class="floating-element"></div>
+            <div class="floating-element"></div>
+          </div>
+
+          <!-- Glow Effects -->
+          <div class="shine-cta__glow"></div>
+          <div class="shine-cta__glow"></div>
+
+          <div class="shine-cta__content">
+            <div class="row justify-content-center">
+              <div class="col-md-10 col-xl-8">
+                <h2 class="shine-cta__title">Ready for a responsive website that converts?</h2>
+                <div class="about-title-bar mb-4"></div>
+                <button class="shine-cta__btn" id="consultationBtn">
+                  <span class="shine-cta__btn-text">
+                    <a href="./quote.html" style="color: inherit; text-decoration: none;">Get Your Free Quote Today</a>
+                    <svg class="shine-cta__btn-icon" width="16" height="16" viewBox="0 0 24 24" fill="none"
+                      xmlns="http://www.w3.org/2000/svg">
+                      <path d="M5 12H19M19 12L13 6M19 12L13 18" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                  </span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-4 mb-4">
+          <div class="footer-brand" style="color: var(--navy);">
+            <a href="./index.html" style="color: inherit; text-decoration: none;">EVOTECH.STUDIO</a>
+          </div>
+          <div class="footer-tagline">Your dedicated partners in digital transformation. We craft innovative web,
+            design, and marketing solutions that drive sustainable growth and ensure operational excellence for
+            businesses in Karachi and worldwide.</div>
+        </div>
+
+        <!-- Company Links -->
+        <div class="col-lg-2 col-md-4 mb-4">
+          <h5>Company</h5>
+          <ul class="footer-links">
+            <li><a href="./about.html">About Us</a></li>
+            <li><a href="./service.html">Services</a></li>
+            <li><a href="./portfolio.html">Portfolio</a></li>
+          </ul>
+        </div>
+
+        <!-- Resources Links -->
+        <div class="col-lg-3 col-md-4 mb-4">
+          <h5>Resources</h5>
+          <ul class="footer-links">
+            <li><a href="./contact.html">Contact Us</a></li>
+            <li><a href="./privacyPolicy.html">Privacy Policy</a></li>
+            <li><a href="./TermsService.html">Terms of Service</a></li>
+          </ul>
+        </div>
+
+        <!-- Connect Links -->
+        <div class="col-lg-3 col-md-4 mb-4">
+          <h5>Connect</h5>
+          <ul class="footer-links">
+            <li><a href="https://www.linkedin.com/company/evotech-studio" target="_blank">LinkedIn</a></li>
+            <li><a href="https://www.instagram.com/evotechstudio?igsh=MXhzZm80ZWluZGFkMA=="
+                target="_blank">Instagram</a></li>
+            <li><a href="https://www.facebook.com/share/1CK7o8n4tr/" target="_blank">Facebook</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Footer Bottom -->
+      <div class="footer-bottom">
+        <div class="row align-items-center">
+          <div class="col-md-6">
+            <span>© 2025 EvoTech Studio. Karachi, Pakistan. All Rights Reserved.</span>
+          </div>
+          <div class="col-md-6 text-md-end">
+            <div class="footer-social-icons">
+              <a href="https://www.facebook.com/share/1CK7o8n4tr/" target="_blank"><i class="bi bi-facebook"></i></a>
+              <a href="https://www.linkedin.com/company/evotech-studio" target="_blank"><i
+                  class="bi bi-linkedin"></i></a>
+              <a href="https://www.instagram.com/evotechstudio?igsh=MXhzZm80ZWluZGFkMA==" target="_blank"><i
+                  class="bi bi-instagram"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+  <script>
+    AOS.init();
+  </script>
+
+</body>
+
+</html>

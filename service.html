@@ -1,0 +1,697 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="icon" href="./assets/images/Logo.png" type="image/png">
+
+  <title>Digital Services Karachi | Web Development & Design</title>
+  <meta name="description" content="Comprehensive digital services in Karachi: web development, UI/UX design, Shopify development, SEO & digital marketing. Expert solutions for your business.">
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+    crossorigin="anonymous"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.2/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+  <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+
+  <link rel="stylesheet" href="./assets/css/about.css">
+  <link rel="stylesheet" href="./assets/css/style.css">
+  <link rel="stylesheet" href="./assets/css/service.css">
+
+
+</head>
+
+<body>
+
+
+  <!-- =================================== NAVBAR SECTION =========================================  -->
+
+  <nav class="evo-navbar">
+    <div class="evo-navbar__container">
+      <!-- Logo -->
+      <a href="./index.html" class="evo-navbar__logo">
+        <img src="./assets/images/Logo.png" alt="EVO TECH STUDIO" />
+      </a>
+
+      <!-- Main Navigation -->
+      <div class="evo-navbar__menu">
+        <ul class="evo-navbar__links">
+          <li class="evo-navbar__item">
+            <a href="./index.html" class="evo-navbar__link">
+              <span class="evo-navbar__link-text">Home</span>
+              <span class="evo-navbar__link-indicator"></span>
+            </a>
+          </li>
+          <li class="evo-navbar__item">
+            <a href="./about.html" class="evo-navbar__link">
+              <span class="evo-navbar__link-text">About us</span>
+              <span class="evo-navbar__link-indicator"></span>
+            </a>
+          </li>
+          <li class="evo-navbar__item">
+            <a href="./service.html" class="evo-navbar__link">
+              <span class="evo-navbar__link-text  evo-navbar__link--active">Service</span>
+              <span class="evo-navbar__link-indicator"></span>
+            </a>
+          </li>
+          <li class="evo-navbar__item">
+            <a href="./portfolio.html" class="evo-navbar__link">
+              <span class="evo-navbar__link-text">Portfolio</span>
+              <span class="evo-navbar__link-indicator"></span>
+            </a>
+          </li>
+          <li class="evo-navbar__item">
+            <a href="./contact.html" class="evo-navbar__link">
+              <span class="evo-navbar__link-text">Contact</span>
+              <span class="evo-navbar__link-indicator"></span>
+            </a>
+          </li>
+        </ul>
+      </div>
+
+      <!-- CTA Button -->
+      <div class="evo-navbar__cta">
+        <button class="evo-btn">
+          <span class="evo-btn__gradient-bg"></span>
+          <span class="evo-btn__text"><a href="./quote.html" style="color: inherit; text-decoration: none;">Get a Quote
+            </a></span>
+          <span class="evo-btn__icon">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M5 12H19M19 12L12 5M19 12L12 19" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round" />
+            </svg>
+          </span>
+        </button>
+      </div>
+
+      <!-- Mobile Toggle -->
+      <button class="evo-navbar__toggle" type="button" aria-label="Toggle menu">
+        <span class="evo-navbar__toggle-line"></span>
+        <span class="evo-navbar__toggle-line"></span>
+        <span class="evo-navbar__toggle-line"></span>
+      </button>
+
+      <!-- Mobile Menu -->
+      <div class="evo-mobile-menu">
+        <div class="evo-mobile-menu__header">
+          <h3 class="evo-mobile-menu__title"></h3>
+          <button class="evo-mobile-menu__close" aria-label="Close menu">
+            <!-- <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M18 6L6 18M6 6L18 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round" />
+            </svg> -->
+          </button>
+        </div>
+        <div class="evo-mobile-menu__body">
+          <ul class="evo-mobile-menu__links">
+            <li class="evo-mobile-menu__item">
+              <a href="./index.html" class="evo-mobile-menu__link">Home</a>
+            </li>
+            <li class="evo-mobile-menu__item">
+              <a href="./about.html" class="evo-mobile-menu__link">About us</a>
+            </li>
+            <li class="evo-mobile-menu__item">
+              <a href="./service.html" class="evo-mobile-menu__link  evo-mobile-menu__link--active">Service</a>
+            </li>
+            <li class="evo-mobile-menu__item">
+              <a href="./portfolio.html" class="evo-mobile-menu__link">Portfolio</a>
+            </li>
+            <li class="evo-mobile-menu__item">
+              <a href="./contact.html" class="evo-mobile-menu__link">Contact</a>
+            </li>
+          </ul>
+          <div class="evo-mobile-menu__cta">
+            <button class="evo-btn evo-btn--mobile">
+              <span class="evo-btn__gradient-bg"></span>
+              <span class="evo-btn__text"><a href="./quote.html" style="color: inherit; text-decoration: none;">Get a
+                  Quote </a></span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </nav>
+  <!-- =================================== HERO SECTION =========================================  -->
+
+  <section class="about-hero-container">
+    <!-- Animated Background -->
+    <div class="wave-bg">
+      <div class="wave"></div>
+      <div class="wave"></div>
+      <div class="wave"></div>
+    </div>
+
+    <!-- Floating Shapes -->
+    <div class="floating-shapes">
+      <div class="shape"></div>
+      <div class="shape"></div>
+      <div class="shape"></div>
+      <div class="shape"></div>
+      <div class="shape"></div>
+    </div>
+
+    <!-- Content -->
+    <div class="hero-content">
+      <h1 class="hero-title">Digital Services in Karachi Pakistan</h1>
+      <div class="breadcrumb">
+        <a href="./index.html">
+          <i class="fa fa-home"></i>
+          <span>Home</span>
+        </a>
+        <div class="current">
+          <i class="fa-regular fa-circle-dot"></i>
+          <span>Services</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================ SERVICES SECTION =========================== -->
+
+  <section class="services-showcase mt-5">
+    <div class="container">
+
+      <div class="section-header text-center mb-5">
+        <h2 class="digi-title">Our Expert Services</h2>
+        <div class="digi-title-bar"></div>
+        <p class="showcase-subtitle mt-3">Expert web development company in Karachi offering custom websites, responsive design, and digital marketing solutions. Transform your business with our proven expertise.</p>
+      </div>
+
+      <div class="service-cards">
+        <!-- Web Development Service Card -->
+        <div class="service-card" data-animation="slide-up">
+          <div class="card-visual order-first">
+            <div class="card-image-container">
+              <div class="floating-element" data-floating="top-left"></div>
+              <div class="floating-element" data-floating="bottom-right"></div>
+              <img src="./assets/images/service/Software Development.png" alt="Web Development" class="card-image">
+              <div class="image-shape"></div>
+            </div>
+          </div>
+
+          <div class="card-content">
+            <div class="service-icon-wrapper" data-animation="bounce">
+              <i class="fas fa-code service-icon-primary"></i>
+              <div class="icon-glow"></div>
+            </div>
+            <h3 class="service-card-title" data-animation="fade-right">Web Development</h3>
+            <p class="service-card-tagline" data-animation="fade-right" data-delay="100">Dreaming of a website that wows
+              and works wonders?</p>
+
+            <div class="card-divider" data-animation="grow-width" data-delay="200"></div>
+
+            <p class="service-card-description" data-animation="fade-up" data-delay="300">
+              We build lightning-fast, secure, and scalable websites tailored to your unique business goals. From
+              stunning landing pages to complex e-commerce platforms and robust web apps, we turn your vision into a
+              high-performing digital reality.
+            </p>
+
+            <ul class="service-features" data-animation="fade-up" data-delay="400">
+              <li class="feature" data-animation="slide-right">
+                <span class="feature-check"><i class="fas fa-check"></i></span>
+                <span class="feature-text">Custom Design & Bespoke Development</span>
+              </li>
+              <li class="feature" data-animation="slide-right" data-delay="50">
+                <span class="feature-check"><i class="fas fa-check"></i></span>
+                <span class="feature-text">Flawlessly Responsive on All Devices</span>
+              </li>
+              <li class="feature" data-animation="slide-right" data-delay="100">
+                <span class="feature-check"><i class="fas fa-check"></i></span>
+                <span class="feature-text">Seamless CMS Integration & Control</span>
+              </li>
+              <li class="feature" data-animation="slide-right" data-delay="150">
+                <span class="feature-check"><i class="fas fa-check"></i></span>
+                <span class="feature-text">Peak Performance & Speed Optimization</span>
+              </li>
+            </ul>
+
+            <div class="card-action" data-animation="fade-up" data-delay="500">
+              <a href="./quote.html" class="action-button">
+                <span class="button-text">Launch Your Site</span>
+                <span class="button-icon"><i class="fas fa-arrow-right"></i></span>
+                <div class="button-glow"></div>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- UI/UX Design Service Card -->
+        <div class="service-card" data-animation="slide-up" data-delay="200">
+          <div class="card-visual order-first">
+            <div class="card-image-container">
+              <div class="floating-element" data-floating="top-right"></div>
+              <div class="floating-element" data-floating="bottom-left"></div>
+              <img src="./assets/images/service/UIUX Design.png" alt="UI/UX Design" class="card-image">
+              <div class="image-shape"></div>
+            </div>
+          </div>
+
+          <div class="card-content">
+            <div class="service-icon-wrapper" data-animation="bounce">
+              <i class="fas fa-paint-brush service-icon-primary"></i>
+              <div class="icon-glow"></div>
+            </div>
+            <h3 class="service-card-title" data-animation="fade-right">UI/UX Design</h3>
+            <p class="service-card-tagline" data-animation="fade-right" data-delay="100">Want users to not just use, but
+              love your product?</p>
+
+            <div class="card-divider" data-animation="grow-width" data-delay="200"></div>
+
+            <p class="service-card-description" data-animation="fade-up" data-delay="300">
+              We dive deep into user needs to craft intuitive, engaging, and truly impactful digital experiences. From
+              initial research to pixel-perfect interfaces, we design with your users at heart, ensuring satisfaction
+              and driving results
+            </p>
+
+            <ul class="service-features" data-animation="fade-up" data-delay="400">
+              <li class="feature" data-animation="slide-right">
+                <span class="feature-check"><i class="fas fa-check"></i></span>
+                <span class="feature-text">Insightful User Research & Personas</span>
+              </li>
+              <li class="feature" data-animation="slide-right" data-delay="50">
+                <span class="feature-check"><i class="fas fa-check"></i></span>
+                <span class="feature-text">Strategic Wireframing & Interactive Prototyping</span>
+              </li>
+              <li class="feature" data-animation="slide-right" data-delay="100">
+                <span class="feature-check"><i class="fas fa-check"></i></span>
+                <span class="feature-text">Stunning High-Fidelity Visual Design</span>
+              </li>
+              <li class="feature" data-animation="slide-right" data-delay="150">
+                <span class="feature-check"><i class="fas fa-check"></i></span>
+                <span class="feature-text">Rigorous Usability Testing & Iteration</span>
+              </li>
+            </ul>
+
+            <div class="card-action" data-animation="fade-up" data-delay="500">
+              <a href="./quote.html" class="action-button">
+                <span class="button-text"> Elevate Your Experience</span>
+                <span class="button-icon"><i class="fas fa-arrow-right"></i></span>
+                <div class="button-glow"></div>
+              </a>
+            </div>
+          </div>
+        </div>
+
+
+
+        <!-- Shopify  Service Card -->
+        <div class="service-card" data-animation="slide-up">
+          <div class="card-visual order-first">
+            <div class="card-image-container">
+              <div class="floating-element" data-floating="top-left"></div>
+              <div class="floating-element" data-floating="bottom-right"></div>
+              <img src="./assets/images/service/Shopify_2.png" alt="Shopify Development" class="card-image">
+              <div class="image-shape"></div>
+            </div>
+          </div>
+
+          <div class="card-content">
+            <div class="service-icon-wrapper" data-animation="bounce">
+              <img src="./assets/images/service/Shopify_Icon.png" alt="Shopify Icon" class="service-icon-primary"
+                style="width: 40px; height: 40px; fill: white;" />
+
+              <div class="icon-glow"></div>
+            </div>
+            <h3 class="service-card-title" data-animation="fade-right">Shopify Development</h3>
+            <p class="service-card-tagline" data-animation="fade-right" data-delay="100"> Ready to launch an e-commerce
+              powerhouse?</p>
+
+            <div class="card-divider" data-animation="grow-width" data-delay="200"></div>
+
+            <p class="service-card-description" data-animation="fade-up" data-delay="300">
+              We build conversion-focused Shopify stores designed for explosive sales, incredible speed, and a customer
+              experience that keeps them coming back. Get ready to scale your brand with confidence.
+            </p>
+
+            <ul class="service-features" data-animation="fade-up" data-delay="400">
+              <li class="feature" data-animation="slide-right">
+                <span class="feature-check"><i class="fas fa-check"></i></span>
+                <span class="feature-text">Custom Shopify Theme Design</span>
+              </li>
+              <li class="feature" data-animation="slide-right" data-delay="50">
+                <span class="feature-check"><i class="fas fa-check"></i></span>
+                <span class="feature-text">App Integration & Feature Enhancement</span>
+              </li>
+              <li class="feature" data-animation="slide-right" data-delay="100">
+                <span class="feature-check"><i class="fas fa-check"></i></span>
+                <span class="feature-text">Mobile-First Responsive Design</span>
+              </li>
+              <li class="feature" data-animation="slide-right" data-delay="150">
+                <span class="feature-check"><i class="fas fa-check"></i></span>
+                <span class="feature-text">Speed & Conversion Rate Optimization</span>
+              </li>
+            </ul>
+
+            <div class="card-action" data-animation="fade-up" data-delay="500">
+              <a href="./quote.html" class="action-button">
+                <span class="button-text">Build Your Shopify Empire</span>
+                <span class="button-icon"><i class="fas fa-arrow-right"></i></span>
+                <div class="button-glow"></div>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!--  SEO & Digital Marketing Service Card -->
+        <div class="service-card" data-animation="slide-up" data-delay="200">
+          <div class="card-visual order-first">
+            <div class="card-image-container">
+              <div class="floating-element" data-floating="top-right"></div>
+              <div class="floating-element" data-floating="bottom-left"></div>
+              <img src="./assets/images/service/sco2.webp" alt=" SEO & Digital Marketing" class="card-image">
+              <div class="image-shape"></div>
+            </div>
+          </div>
+
+          <div class="card-content">
+            <div class="service-icon-wrapper" data-animation="bounce">
+              <i class="fas fa-chart-line service-icon-primary"></i>
+
+              <div class="icon-glow"></div>
+            </div>
+            <h3 class="service-card-title" data-animation="fade-right"> SEO & Digital Marketing</h3>
+            <p class="service-card-tagline" data-animation="fade-right" data-delay="100">Need to dominate search and
+              drive real growth?</p>
+
+            <div class="card-divider" data-animation="grow-width" data-delay="200"></div>
+
+            <p class="service-card-description" data-animation="fade-up" data-delay="300">
+              Our data-driven SEO and digital marketing strategies cut through the noise, connecting your brand with the
+              right audience at the perfect moment to skyrocket traffic, leads, and conversions.
+            </p>
+
+            <ul class="service-features" data-animation="fade-up" data-delay="400">
+              <li class="feature" data-animation="slide-right">
+                <span class="feature-check"><i class="fas fa-check"></i></span>
+                <span class="feature-text">Targeted On-Page & Technical SEO</span>
+              </li>
+              <li class="feature" data-animation="slide-right" data-delay="50">
+                <span class="feature-check"><i class="fas fa-check"></i></span>
+                <span class="feature-text">Compelling Content Marketing & Strategy</span>
+              </li>
+              <li class="feature" data-animation="slide-right" data-delay="100">
+                <span class="feature-check"><i class="fas fa-check"></i></span>
+                <span class="feature-text">Engaging Social Media Management</span>
+              </li>
+              <li class="feature" data-animation="slide-right" data-delay="150">
+                <span class="feature-check"><i class="fas fa-check"></i></span>
+                <span class="feature-text">High-ROI PPC & Google Ads Campaigns</span>
+              </li>
+            </ul>
+
+            <div class="card-action" data-animation="fade-up" data-delay="500">
+              <a href="./quote.html" class="action-button">
+                <span class="button-text"> Boost Your Visibility Now</span>
+                <span class="button-icon"><i class="fas fa-arrow-right"></i></span>
+                <div class="button-glow"></div>
+              </a>
+            </div>
+          </div>
+        </div>
+
+
+
+
+
+        <!-- Graphic Design  Service Card -->
+        <div class="service-card" data-animation="slide-up">
+          <div class="card-visual order-first">
+            <div class="card-image-container">
+              <div class="floating-element" data-floating="top-left"></div>
+              <div class="floating-element" data-floating="bottom-right"></div>
+              <img src="./assets/images/service/Graphic Design.webp" alt="Graphic Design" class="card-image">
+              <div class="image-shape"></div>
+            </div>
+          </div>
+
+          <div class="card-content">
+            <div class="service-icon-wrapper" data-animation="bounce">
+              <i class="fas fa-palette service-icon-primary"></i>
+
+              <div class="icon-glow"></div>
+            </div>
+            <h3 class="service-card-title" data-animation="fade-right">Graphic Design</h3>
+            <p class="service-card-tagline" data-animation="fade-right" data-delay="100">Need visuals that captivate and
+              communicate clearly?</p>
+
+            <div class="card-divider" data-animation="grow-width" data-delay="200"></div>
+
+            <p class="service-card-description" data-animation="fade-up" data-delay="300">
+              We craft stunning and effective visual assets that elevate your brand identity and engage your audience.
+              From logos and branding packages to marketing materials and digital graphics, our designs make a memorable
+              impact.
+            </p>
+
+            <ul class="service-features" data-animation="fade-up" data-delay="400">
+              <li class="feature" data-animation="slide-right">
+                <span class="feature-check"><i class="fas fa-check"></i></span>
+                <span class="feature-text">Brand Identity & Logo Design</span>
+              </li>
+              <li class="feature" data-animation="slide-right" data-delay="50">
+                <span class="feature-check"><i class="fas fa-check"></i></span>
+                <span class="feature-text">Marketing & Advertising Materials</span>
+              </li>
+              <li class="feature" data-animation="slide-right" data-delay="100">
+                <span class="feature-check"><i class="fas fa-check"></i></span>
+                <span class="feature-text">Digital Graphics & Illustrations</span>
+              </li>
+              <li class="feature" data-animation="slide-right" data-delay="150">
+                <span class="feature-check"><i class="fas fa-check"></i></span>
+                <span class="feature-text">Print Design & Layout</span>
+              </li>
+            </ul>
+
+            <div class="card-action" data-animation="fade-up" data-delay="500">
+              <a href="./quote.html" class="action-button">
+                <span class="button-text">Bring Your Vision to Life </span>
+                <span class="button-icon"><i class="fas fa-arrow-right"></i></span>
+                <div class="button-glow"></div>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!--  Maintenance & Support Service Card -->
+        <div class="service-card" data-animation="slide-up" data-delay="200">
+          <div class="card-visual order-first">
+            <div class="card-image-container">
+              <div class="floating-element" data-floating="top-right"></div>
+              <div class="floating-element" data-floating="bottom-left"></div>
+              <img src="./assets/images/service/Maintenance___Support.png" alt=" Maintenance & Support"
+                class="card-image">
+              <div class="image-shape"></div>
+            </div>
+          </div>
+
+          <div class="card-content">
+            <div class="service-icon-wrapper" data-animation="bounce">
+              <i class="fas fa-headset service-icon-primary"></i>
+
+              <div class="icon-glow"></div>
+            </div>
+            <h3 class="service-card-title" data-animation="fade-right"> Maintenance & Support</h3>
+            <p class="service-card-tagline" data-animation="fade-right" data-delay="100"> Want to keep your digital
+              assets secure, updated, and performing optimally?</p>
+
+            <div class="card-divider" data-animation="grow-width" data-delay="200"></div>
+
+            <p class="service-card-description" data-animation="fade-up" data-delay="300">
+              Our comprehensive maintenance and support services ensure your website and applications run smoothly,
+              remain secure, and stay up-to-date. We provide peace of mind with proactive monitoring and responsive
+              assistance.
+            </p>
+
+            <ul class="service-features" data-animation="fade-up" data-delay="400">
+              <li class="feature" data-animation="slide-right">
+                <span class="feature-check"><i class="fas fa-check"></i></span>
+                <span class="feature-text">Regular Updates & Security Patching</span>
+              </li>
+              <li class="feature" data-animation="slide-right" data-delay="50">
+                <span class="feature-check"><i class="fas fa-check"></i></span>
+                <span class="feature-text">Performance Monitoring & Optimization</span>
+              </li>
+              <li class="feature" data-animation="slide-right" data-delay="100">
+                <span class="feature-check"><i class="fas fa-check"></i></span>
+                <span class="feature-text">Bug Fixes & Troubleshooting</span>
+              </li>
+              <li class="feature" data-animation="slide-right" data-delay="150">
+                <span class="feature-check"><i class="fas fa-check"></i></span>
+                <span class="feature-text">Reliable Technical Support</span>
+              </li>
+            </ul>
+
+            <div class="card-action" data-animation="fade-up" data-delay="500">
+              <a href="./quote.html" class="action-button">
+                <span class="button-text">Secure Your Platform </span>
+                <span class="button-icon"><i class="fas fa-arrow-right"></i></span>
+                <div class="button-glow"></div>
+              </a>
+            </div>
+          </div>
+        </div>
+
+
+
+
+      </div>
+    </div>
+
+    <!-- Background decoration elements -->
+    <div class="bg-decoration" data-position="top-left"></div>
+    <div class="bg-decoration" data-position="bottom-right"></div>
+  </section>
+
+
+  <!-- =================================== FOOTER SECTION =========================================  -->
+
+  <div class="container shine-cta-wrapper">
+    <div class="row justify-content-center">
+      <div class="col-lg-10">
+        <div class="shine-cta">
+          <!-- Floating Elements -->
+          <div class="shine-cta__floating-elements">
+            <div class="floating-element"></div>
+            <div class="floating-element"></div>
+            <div class="floating-element"></div>
+            <div class="floating-element"></div>
+          </div>
+
+          <!-- Glow Effects -->
+          <div class="shine-cta__glow"></div>
+          <div class="shine-cta__glow"></div>
+
+          <div class="shine-cta__content">
+            <div class="row justify-content-center">
+              <div class="col-md-10 col-xl-8">
+                <h2 class="shine-cta__title">Ready to build something great?</h2>
+                <div class="about-title-bar  mb-4"></div>
+                <button class="shine-cta__btn" id="consultationBtn">
+                  <span class="shine-cta__btn-text">
+                    Discuss Your Project (Free)
+                    <svg class="shine-cta__btn-icon" width="16" height="16" viewBox="0 0 24 24" fill="none"
+                      xmlns="http://www.w3.org/2000/svg">
+                      <path d="M5 12H19M19 12L13 6M19 12L13 18" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                  </span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+  <footer class="footer">
+    <div class="container">
+      <div class="row">
+
+        <div class="col-lg-4 mb-4">
+          <div class="footer-brand" style="color: var(--navy);">
+            <a href="./index.html" style="color: inherit; text-decoration: none;">EVOTECH.STUDIO</a>
+          </div>
+
+          <div class="footer-tagline">Your dedicated partners in digital transformation. We craft innovative web,
+            design, and marketing solutions that drive sustainable growth and ensure operational excellence for
+            businesses in Karachi and worldwide.</div>
+        </div>
+
+        <!-- Company Links -->
+        <div class="col-lg-2 col-md-4 mb-4">
+          <h5>Company</h5>
+          <ul class="footer-links">
+            <li><a href="./about.html">About Us</a></li>
+            <li><a href="./service.html">Services</a></li>
+            <li><a href="./portfolio.html">Portfolio</a></li>
+          </ul>
+        </div>
+
+        <!-- Resources Links -->
+        <div class="col-lg-3 col-md-4 mb-4">
+          <h5>Resources</h5>
+          <ul class="footer-links">
+            <li><a href="./contact.html">Contact Us</a></li>
+            <li><a href="./privacyPolicy.html">Privacy Policy</a></li>
+            <li><a href="./TermsService.html">Terms of Service</a></li>
+          </ul>
+        </div>
+
+        <!-- Connect Links -->
+        <div class="col-lg-3 col-md-4 mb-4">
+          <h5>Connect</h5>
+          <ul class="footer-links">
+            <li><a href="https://www.linkedin.com/company/evotech-studio" target="_blank">LinkedIn</a></li>
+            <li><a href="https://www.instagram.com/evotechstudio?igsh=MXhzZm80ZWluZGFkMA=="
+                target="_blank">Instagram</a></li>
+            <li><a href="https://www.facebook.com/share/1CK7o8n4tr/" target="_blank">Facebook</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Footer Bottom -->
+      <div class="footer-bottom">
+        <div class="row align-items-center">
+          <div class="col-md-6">
+            <span>© 2025 EvoTech Studio. Karachi, Pakistan. All Rights Reserved.</span>
+          </div>
+          <div class="col-md-6 text-md-end">
+            <div class="footer-social-icons">
+              <a href="https://www.facebook.com/share/1CK7o8n4tr/" target="_blank"><i class="bi bi-facebook"></i></a>
+              <a href="https://www.linkedin.com/company/evotech-studio" target="_blank"><i
+                  class="bi bi-linkedin"></i></a>
+              <a href="https://www.instagram.com/evotechstudio?igsh=MXhzZm80ZWluZGFkMA==" target="_blank"><i
+                  class="bi bi-instagram"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+
+
+
+
+  <!-- =================================== FLOTING ICON SECTION =========================================  -->
+
+ <div class="contact-toggle">
+    <div class="contact-icons">
+      <a href="https://wa.me/923243354583?text=Hello%20Faizan%2C%20I%20am%20interested%20in%20your%20services."
+        target="_blank" class="contact-icon whatsapp" title="WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+      </a>
+      <a href="mailto:faizanmatee@gmail.com?subject=Service%20Inquiry&body=Hello%20Faizan%2C%0A%0AI%20would%20like%20to%20inquire%20about%20your%20services.%20Please%20provide%20more%20details.%0A%0ARegards%2C"
+        class="contact-icon email" title="Email">
+        <i class="fas fa-envelope"></i>
+      </a>
+      <a href="tel:+923243354583" class="contact-icon phone" title="Call">
+        <i class="fas fa-phone-alt"></i>
+      </a>
+    </div>
+    <button class="main-contact-btn" id="toggleContact">
+      <i class="fas fa-comment-dots"></i>
+    </button>
+  </div>
+
+
+
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="./assets/js/script.js"></script>
+  <script src="./assets/js/service.js"></script>
+  <script src="./assets/js/about.js"></script>
+
+</body>
+
+</html>
